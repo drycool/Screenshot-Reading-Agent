@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project-specific
+results/
+temp/
+clipboard_image.png
+
+# IDE
+.vscode/
+.idea/
